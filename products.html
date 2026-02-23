@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Products</title>
+        <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <div class="navigation">
+            <div class="logo">
+                <img src="logo.png" alt="Cold Brew Logo" >
+            </div>
+        <ul>
+           <li>
+            <a href="">Home</a>
+           </li>
+           <li>
+            <a href="">About</a>
+           </li>
+           <li>
+            <a href="products.html">Products</a>
+           </li>
+        </ul>
+        </div>
+    </header>
+    <hr>
+    <section class="products">
+        <h2>Menu</h2>
+
+        <div class="product-container">
+
+        <div class="product-card">
+        <img src="product1.jpg" alt="Cold Brew Matcha">
+        <h3>Cold Brew Matcha</h3>
+        <p>Php 78</p>
+        <button onclick="addToCart('Cold Brew Matcha',78)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+        <img src="product2.jpg" alt="Cold Brew Matcha">
+        <h3>Cold Brew Boba</h3>
+        <p>Php 108</p>
+        <button onclick="addToCart('Cold Brew Matcha',78)">Add to Cart</button>
+        </div>
+
+        <div class="product-card">
+        <img src="product 3.jpg" alt="Cold Brew Matcha">
+        <h3>Cold Brew Americano</h3>
+        <p>Php 98</p>
+        <button onclick="addToCart('Cold Brew Matcha',78)">Add to Cart</button>
+        </div>
+
+        </div>
+
+    </section>
+
+
+        <section class="cart">
+        <h2>Your Cart</h2>
+        <ul id="cart-items"></ul>
+        <h3>Total: Php<span id="total">0</span>
+        </section>
+
+    </div>
+    </section>
+    <script>
+        let total = 0;
+
+        function addToCart(product, price){
+            const cart = document.getElementById("cart-item");
+            const li = document.createElement("li");
+
+            li.textContent = products + "-Php" + price;
+            cart.appendChild(li);
+
+            total += price;
+            doucment.getElementById("total").innerText = total;
+        }
+</script>
+</body>
+</html>
